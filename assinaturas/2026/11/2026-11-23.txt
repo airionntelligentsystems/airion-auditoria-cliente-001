@@ -1,0 +1,5 @@
+cliente: cliente-001
+dia: 2026-11-23 (horário de Brasília)
+assinatura: 071f306efee05673ba17a2db8fcad0f974d25ddc6ad19a412ba761a446d7e1a3
+selada_em: 2026-11-24T03:34:30.938425+00:00
+algoritmo: SHA-256 encadeado do livro clima_audit (ver README)
